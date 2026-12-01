@@ -29,6 +29,8 @@ export default defineConfig({
         sans: 'DM Sans',
         serif: 'DM Serif Display',
         mono: 'DM Mono',
+        hand: 'Caveat:400,700',
+        pen: 'Patrick Hand',
       },
       processors: createLocalFontProcessor(),
     }),
