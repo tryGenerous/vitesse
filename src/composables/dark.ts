@@ -1,4 +1,3 @@
-// these APIs are auto-imported from @vueuse/core
-export const isDark = useDark()
-export const toggleDark = useToggle(isDark)
-export const preferredDark = usePreferredDark()
+// light theme only
+export const isDark = ref(false)
+export const preferredDark = ref(false)

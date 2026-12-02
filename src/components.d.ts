@@ -11,6 +11,9 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
+    CartDrawer: typeof import('./components/CartDrawer.vue')['default']
+    ProductCard: typeof import('./components/ProductCard.vue')['default']
+    ProductDoodle: typeof import('./components/ProductDoodle.vue')['default']
     README: typeof import('./components/README.md')['default']
     RouterLink: typeof import('vue-router')['RouterLink']
     RouterView: typeof import('vue-router')['RouterView']
